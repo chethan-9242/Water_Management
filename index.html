@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Conservation & Irrigation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.0.0/svgs/solid/water.svg">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-draw@1.0.4/dist/leaflet.draw.css" />
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">WaterWise</div>
+        <ul class="nav-links">
+            <li><a href="#drip-irrigation">Drip Irrigation</a></li>
+            <li><a href="#rainwater">Rainwater Harvesting</a></li>
+            <li><a href="#soil-monitoring">Soil Monitoring</a></li>
+            <li><a href="#drought">Drought Techniques</a></li>
+            <li><a href="#calculator">Water Calculator</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Smart Water Management for Sustainable Farming</h1>
+            <p>Revolutionize your farming with efficient irrigation solutions</p>
+            <div class="hero-buttons">
+                <a href="#overview" class="get-started-button">Get Started</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section class="overview" id="overview">
+        <h2>Water Conservation Overview</h2>
+        <div class="stats-container">
+            <div class="stat-card">
+                <i class="fas fa-tint"></i>
+                <h3>70%</h3>
+                <p>Global Water Usage in Agriculture</p>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-seedling"></i>
+                <h3>50%</h3>
+                <p>Water Savings with Smart Irrigation</p>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-chart-line"></i>
+                <h3>2x</h3>
+                <p>Crop Yield Improvement</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Sections -->
+    <div class="main-content">
+        <!-- Drip Irrigation Section -->
+        <section class="content-section" id="drip-irrigation">
+            <h2>Drip Irrigation</h2>
+            <div class="content-grid">
+                <div class="info-card">
+                    <h3>System Components</h3>
+                    <ul>
+                        <li>Main Pipeline System</li>
+                        <li>Drip Emitters & Drippers</li>
+                        <li>Pressure Regulators</li>
+                        <li>Filtration Units</li>
+                        <li>Backflow Preventers</li>
+                        <li>Control Valves</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3>Benefits & Advantages</h3>
+                    <ul>
+                        <li>Water Savings up to 70%</li>
+                        <li>Increased Crop Yield</li>
+                        <li>Reduced Weed Growth</li>
+                        <li>Better Nutrient Management</li>
+                        <li>Lower Labor Costs</li>
+                        <li>Minimal Soil Erosion</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3>Installation Process</h3>
+                    <ol>
+                        <li>Site Assessment & Planning</li>
+                        <li>System Design & Layout</li>
+                        <li>Main Line Installation</li>
+                        <li>Drip Line Placement</li>
+                        <li>Emitter Installation</li>
+                        <li>Testing & Calibration</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rainwater Harvesting Section -->
+        <section class="content-section" id="rainwater">
+            <h2>Rainwater Harvesting</h2>
+            <div class="content-grid">
+                <div class="info-card">
+                    <h3>Collection Methods</h3>
+                    <ul>
+                        <li>Rooftop Collection Systems</li>
+                        <li>Surface Runoff Collection</li>
+                        <li>Ground Catchment Areas</li>
+                        <li>Storage Tank Systems</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3>System Components</h3>
+                    <ul>
+                        <li>Catchment Surface</li>
+                        <li>Gutters and Downspouts</li>
+                        <li>First Flush Diverters</li>
+                        <li>Storage Tanks</li>
+                        <li>Filtration Systems</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3>Benefits</h3>
+                    <ul>
+                        <li>Reduced Water Costs</li>
+                        <li>Sustainable Water Source</li>
+                        <li>Environmental Protection</li>
+                        <li>Flood Prevention</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Soil Monitoring Section -->
+        <section class="content-section" id="soil-monitoring">
+            <h2>Soil Monitoring</h2>
+            <div class="content-grid">
+                <div class="info-card">
+                    <h3>Monitoring Technologies</h3>
+                    <ul>
+                        <li>Soil Moisture Sensors</li>
+                        <li>Tensiometers</li>
+                        <li>Time Domain Reflectometry</li>
+                        <li>Capacitance Probes</li>
+                        <li>IoT-based Systems</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3>Key Parameters</h3>
+                    <ul>
+                        <li>Moisture Content</li>
+                        <li>Soil Temperature</li>
+                        <li>Electrical Conductivity</li>
+                        <li>pH Levels</li>
+                        <li>Nutrient Content</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3>Benefits</h3>
+                    <ul>
+                        <li>Optimized Irrigation</li>
+                        <li>Improved Crop Health</li>
+                        <li>Resource Conservation</li>
+                        <li>Better Yield Management</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Drought Techniques Section -->
+        <section class="content-section" id="drought">
+            <h2>Drought Techniques</h2>
+            <div class="content-grid">
+                <div class="info-card">
+                    <h3>Crop Management</h3>
+                    <ul>
+                        <li>Drought-Resistant Varieties</li>
+                        <li>Deep Root Development</li>
+                        <li>Crop Rotation Strategies</li>
+                        <li>Intercropping Methods</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3>Water Conservation</h3>
+                    <ul>
+                        <li>Deficit Irrigation</li>
+                        <li>Mulching Techniques</li>
+                        <li>Anti-Evaporation Methods</li>
+                        <li>Water Recycling</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3>Emergency Measures</h3>
+                    <ul>
+                        <li>Water Storage Systems</li>
+                        <li>Alternative Sources</li>
+                        <li>Crop Insurance</li>
+                        <li>Emergency Plans</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Interactive Tools Section -->
+    <section class="tools-section" id="calculator">
+        <h2>Interactive Tools</h2>
+        <div class="tools-grid">
+            <!-- Water Calculator -->
+            <div class="tool-card">
+                <h3>Water Savings Calculator</h3>
+                <div id="farm-map" class="farm-map"></div>
+                <div class="map-instructions">
+                    <p>Select your agricultural region by clicking three points on the map to create a triangle.</p>
+                    <button id="reset-map" class="reset-button">Reset Selection</button>
+                </div>
+                <form id="savings-calculator">
+                    <div class="map-data">
+                        <div class="input-group">
+                            <label>Selected Area:</label>
+                            <span id="selected-area">0 acres</span>
+                        </div>
+                        <div class="input-group">
+                            <label>Region Type:</label>
+                            <span id="region-type">Not selected</span>
+                        </div>
+                        <input type="hidden" id="farm-size" name="farm-size" value="0">
+                    </div>
+                    <div class="input-group">
+                        <label for="crop-type">Crop Type:</label>
+                        <select id="crop-type">
+                            <option value="wheat">Wheat</option>
+                            <option value="rice">Rice (Paddy)</option>
+                            <option value="cotton">Cotton</option>
+                            <option value="sugarcane">Sugarcane</option>
+                            <option value="maize">Maize</option>
+                            <option value="pulses">Pulses (Dal)</option>
+                            <option value="oilseeds">Oilseeds</option>
+                            <option value="vegetables">Mixed Vegetables</option>
+                            <option value="fruits">Fruit Orchards</option>
+                            <option value="spices">Spices</option>
+                        </select>
+                    </div>
+                    <button type="submit">Calculate Savings</button>
+                </form>
+                <div id="calculator-results" class="hidden">
+                    <!-- Results will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modals -->
+    <div id="modal-container" class="modal-container hidden">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="geminiService.js"></script>
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet-draw@1.0.4/dist/leaflet.draw.js"></script>
+    <script src="mapData.js"></script>
+</body>
+</html> 
